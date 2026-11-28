@@ -1,0 +1,7 @@
+*.env
+*.pem
+*.key
+id_ed25519
+*.ovpn
+*.log
+*.tmp
